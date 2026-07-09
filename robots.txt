@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rukn-al-riyadh.netlify.app/sitemap.xml
